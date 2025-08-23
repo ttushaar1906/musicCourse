@@ -1,4 +1,5 @@
 import FeaturedCoureses from "@/components/FeaturedCoureses";
+import Footer from "@/components/Footer";
 import HeroSection from "@/components/HeroSection";
 import Instructors from "@/components/Instructors";
 import TertimonalCards from "@/components/TertimonalCards";
@@ -12,6 +13,7 @@ export default function Home() {
       <TertimonalCards />
       <UpcomingWebinas />
       <Instructors />
+      <Footer />
     </main>
   );
 }
