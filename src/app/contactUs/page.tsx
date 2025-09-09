@@ -135,7 +135,7 @@ export default function ContactUs() {
           </h1>
           
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Have a question about our courses? Need technical support? We're here to help you on your musical journey.
+            {`Have a question about our courses? Need technical support? We're here to help you on your musical journey`}.
           </p>
 
           {/* Decorative elements */}
@@ -172,7 +172,7 @@ export default function ContactUs() {
             <div className="bg-gray-800/50 backdrop-blur-lg rounded-3xl p-8 border border-gray-700/50">
               <div className="mb-8">
                 <h2 className="text-3xl font-bold text-white mb-4">Send us a Message</h2>
-                <p className="text-gray-300">Fill out the form below and we'll get back to you as soon as possible.</p>
+                <p className="text-gray-300">{`Fill out the form below and we'll get back to you as soon as possible.`}</p>
               </div>
 
               {submitStatus === 'success' && (
@@ -181,7 +181,7 @@ export default function ContactUs() {
                     <svg className="w-5 h-5 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path>
                     </svg>
-                    <span className="text-green-400 font-medium">Message sent successfully! We'll get back to you soon.</span>
+                    <span className="text-green-400 font-medium">{`Message sent successfully! We'll get back to you soon.`}</span>
                   </div>
                 </div>
               )}

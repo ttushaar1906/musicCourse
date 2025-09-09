@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { ReactNode, ElementType, HTMLAttributes, SVGProps } from "react";
 import {
   motion,
   useAnimationFrame,
@@ -21,14 +21,13 @@ export function Button({
   ...otherProps
 }: {
   borderRadius?: string;
-  children: React.ReactNode;
-  as?: any;
+  children: ReactNode;
+  as?: ElementType; // instead of `any`
   containerClassName?: string;
   borderClassName?: string;
   duration?: number;
   className?: string;
-  [key: string]: any;
-}) {
+} & HTMLAttributes<HTMLElement>) {
   return (
     <Component
       className={cn(
@@ -76,13 +75,12 @@ export const MovingBorder = ({
   ry,
   ...otherProps
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   duration?: number;
   rx?: string;
   ry?: string;
-  [key: string]: any;
-}) => {
-  const pathRef = useRef<any>();
+} & SVGProps<SVGSVGElement>) => {
+  const pathRef = useRef<SVGRectElement | null>(null);
   const progress = useMotionValue<number>(0);
 
   useAnimationFrame((time) => {

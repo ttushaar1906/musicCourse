@@ -4,7 +4,7 @@ import Image from 'next/image'
 import React, { useState } from 'react'
 import courseData from "@/data/musicCousesData.json"
 
-export default function page() {
+export default function Page() {
     const [searchTerm, setSearchTerm] = useState('')
     const [priceFilter, setPriceFilter] = useState('all')
 
@@ -137,7 +137,7 @@ export default function page() {
                         </div>
                     ) : (
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
-                            {filteredCourses.map((course, index) => (
+                            {filteredCourses.map((course) => (
                                 <CardContainer key={course.id} className="inter-var">
                                     <CardBody className="bg-gray-50 relative group/card dark:hover:shadow-2xl dark:hover:shadow-purple-500/[0.1] dark:bg-gray-900/50 dark:border-gray-700/50 border-black/[0.1] w-auto sm:w-[400px] h-auto rounded-2xl p-6 border backdrop-blur-sm">
                                         {/* Course badge */}
